@@ -4,7 +4,7 @@ interface BrandLogoProps {
   inverted?: boolean;
 }
 
-const LOGO_SRC = './assets/aistudio/image_5c9b9d4f.png';
+const LOGO_SRC = './assets/images/logo-nexora-byte.png';
 
 export function BrandLogo({ inverted = false }: BrandLogoProps) {
   const [imgError, setImgError] = useState(false);

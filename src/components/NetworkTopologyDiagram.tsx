@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Maximize2, X, ZoomIn, ZoomOut } from 'lucide-react';
 import { ResilientImage } from './ResilientImage';
 
-const DIAGRAM_SRC = './assets/aistudio/image_da66847c.png';
+const DIAGRAM_SRC = './assets/images/diagrama-red-brisas-del-golf.png';
 const DIAGRAM_ALT =
   'Diagrama de Red Lógica del Edificio de Oficinas Brisas del Golf: Internet, ISP, Firewall UTM, Core Switch en Rack MDF 42U, backbone vertical Fibra OM4 hacia 20 IDFs por piso, 490 puntos de cableado Cat 6A, Lobby, Sala de conferencias y Roof-top';
 
