@@ -1,50 +1,67 @@
+import { useState } from 'react';
+
 interface BrandLogoProps {
   inverted?: boolean;
 }
 
+const LOGO_SRC = './assets/aistudio/image_5c9b9d4f.png';
+
 export function BrandLogo({ inverted = false }: BrandLogoProps) {
+  const [imgError, setImgError] = useState(false);
+
   return (
     <span className="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0">
-      <svg
-        width="34"
-        height="34"
-        viewBox="0 0 36 36"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        aria-hidden="true"
-        className="shrink-0"
-      >
-        <rect
+      {!imgError ? (
+        <span
+          className={`inline-flex items-center justify-center shrink-0 ${
+            inverted ? 'rounded-lg bg-white px-1.5 py-1' : ''
+          }`}
+        >
+          <span className="block h-[39px] w-[64px] overflow-hidden">
+            <img
+              src={LOGO_SRC}
+              alt=""
+              aria-hidden="true"
+              referrerPolicy="no-referrer"
+              onError={() => setImgError(true)}
+              className={`block h-auto w-[64px] max-w-none select-none ${
+                inverted ? '' : 'mix-blend-multiply'
+              }`}
+            />
+          </span>
+        </span>
+      ) : (
+        <svg
           width="36"
           height="36"
-          rx="8"
-          fill={inverted ? '#1B365D' : '#0F172A'}
-        />
-        <rect
-          x="1"
-          y="1"
-          width="34"
-          height="34"
-          rx="7"
-          stroke={inverted ? '#06B6D4' : '#1B365D'}
-          strokeOpacity="0.45"
-        />
-        {/* Minimalist geometric NB monogram */}
-        <path
-          d="M7.5 25V11H10.5L15.6 19.6V11H18.3V25H15.5L10.2 16V25H7.5Z"
-          fill="#FFFFFF"
-        />
-        <path
-          d="M20.4 25V11H25.7C27.9 11 29.2 12.1 29.2 14.1C29.2 15.5 28.4 16.6 27.1 17.1C28.7 17.6 29.7 18.8 29.7 20.6C29.7 23.3 27.9 25 25.1 25H20.4ZM23.1 16.4H25C26 16.4 26.6 15.8 26.6 14.8C26.6 13.8 26 13.3 25 13.3H23.1V16.4ZM23.1 22.6H25.2C26.3 22.6 27 21.9 27 20.8C27 19.6 26.3 18.9 25.1 18.9H23.1V22.6Z"
-          fill="#06B6D4"
-        />
-      </svg>
+          viewBox="0 0 36 36"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+          className="shrink-0"
+        >
+          <rect
+            width="36"
+            height="36"
+            rx="8"
+            fill={inverted ? '#1B365D' : '#0F172A'}
+          />
+          <path
+            d="M7.5 25V11H10.5L15.6 19.6V11H18.3V25H15.5L10.2 16V25H7.5Z"
+            fill="#3A55A4"
+          />
+          <path
+            d="M20.4 25V11H25.7C27.9 11 29.2 12.1 29.2 14.1C29.2 15.5 28.4 16.6 27.1 17.1C28.7 17.6 29.7 18.8 29.7 20.6C29.7 23.3 27.9 25 25.1 25H20.4Z"
+            fill="#FFFFFF"
+          />
+        </svg>
+      )}
       <span
-        className={`font-[family-name:var(--font-display)] text-base font-extrabold tracking-tight sm:text-lg ${
-          inverted ? 'text-white' : 'text-[#0F172A]'
+        className={`font-[family-name:var(--font-display)] text-sm font-bold tracking-[0.14em] sm:text-base ${
+          inverted ? 'text-white' : 'text-[#1B2B44]'
         }`}
       >
-        NEXORA <span className={inverted ? 'text-[#06B6D4]' : 'text-[#0E7490]'}>BYTE</span>
+        NEXORA BYTE
       </span>
     </span>
   );

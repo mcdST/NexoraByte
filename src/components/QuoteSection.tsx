@@ -286,7 +286,7 @@ export function QuoteSection({
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
           <p className="text-sm font-semibold text-[#0E7490]">
-            Cotizador Interactivo · Precios Referenciales Panamá
+            Cotizador Interactivo
           </p>
           <h2
             id="cotizacion-heading"
@@ -670,10 +670,7 @@ export function QuoteSection({
             className="lg:col-span-5"
           >
             <div className="rounded-xl border border-slate-200 bg-[#0F172A] p-6 text-white sm:p-8 lg:sticky lg:top-24">
-              <p className="text-xs font-semibold text-[#06B6D4]">
-                Estimador Dinámico en Vivo · Panamá
-              </p>
-              <h3 className="mt-1.5 text-xl font-bold tracking-tight text-white">
+              <h3 className="text-xl font-bold tracking-tight text-white">
                 Resumen Presupuestario Referencial
               </h3>
 
@@ -735,14 +732,14 @@ export function QuoteSection({
                   </span>
                 </div>
                 <div className="flex items-center justify-between text-slate-300">
-                  <span>ITBMS Panamá (7.0%)</span>
+                  <span>ITBMS 7%</span>
                   <span className="font-[family-name:var(--font-mono)] font-semibold text-[#06B6D4] tabular-nums">
                     ${formatUsd(estimate.itbms)}
                   </span>
                 </div>
                 <div className="mt-4 border-t border-slate-800 pt-4">
                   <p className="text-xs text-slate-400">
-                    Total Estimado Referencial (USD / B/.)
+                    Total Estimado Referencial
                   </p>
                   <p className="mt-1 font-[family-name:var(--font-mono)] text-3xl font-bold tracking-tight text-white tabular-nums">
                     B/. {formatUsd(estimate.total)}{' '}
@@ -876,7 +873,7 @@ export function QuoteSection({
                 </span>
               </div>
               <div className="mt-1.5 flex justify-between text-xs text-slate-600">
-                <span>ITBMS Panamá (7.0%)</span>
+                <span>ITBMS 7%</span>
                 <span className="font-[family-name:var(--font-mono)] font-semibold tabular-nums">
                   ${formatUsd(ticket.itbms)} USD
                 </span>

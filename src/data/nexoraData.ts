@@ -248,10 +248,10 @@ export const SERVICES: ServiceItem[] = [
     id: 'cableado-estructurado',
     index: '01',
     shortTitle: 'Cableado Estructurado Cat 6A y Fibra OM4',
-    title: 'Cableado Estructurado Certificado (Cat 6A y Fibra OM4)',
+    title: 'Cableado Estructurado Certificado',
     category: 'Infraestructura Pasiva',
     summary:
-      'Tendido horizontal Cat 6A a 10 Gbps (500 MHz) y backbone vertical redundante en fibra multimodo OM4, ejecutado bajo normas internacionales con garantía estructural de 25 años.',
+      'Tendido horizontal Cat 6A a 10 Gbps y backbone vertical redundante en fibra multimodo OM4, ejecutado bajo normas internacionales con garantía estructural de 25 años.',
     deliverables: [
       'Tendido horizontal Cat 6A 10 Gbps y backbone vertical en fibra OM4 redundante',
       'Canalizaciones, bandejas y soportes certificados ANSI/TIA-569',
@@ -283,7 +283,7 @@ export const SERVICES: ServiceItem[] = [
     summary:
       'Protección multicapa del perímetro corporativo e infraestructura de videovigilancia IP aislada lógicamente para garantizar integridad de datos y monitoreo continuo.',
     deliverables: [
-      'Firewalls UTM (Fortinet FortiGate) con inspección profunda IPS/DPI',
+      'Firewalls UTM con inspección profunda IPS/DPI',
       'Túneles seguros VPN IPsec/SSL para teletrabajo y sucursales',
       'Aislamiento de VLAN CCTV PoE y grabación NVR de alta retención 24/7',
     ],
@@ -293,13 +293,13 @@ export const SERVICES: ServiceItem[] = [
     id: 'cuartos-tecnicos-ups',
     index: '04',
     shortTitle: 'Cuartos Técnicos MDF/IDF y UPS',
-    title: 'Cuartos Técnicos (MDF/IDF) y Respaldo Eléctrico (UPS)',
+    title: 'Cuartos Técnicos y Respaldo Eléctrico',
     category: 'Data Center y Energía',
     summary:
       'Adecuación integral de salas de telecomunicaciones con protección física, puesta a tierra certificada y autonomía eléctrica para evitar caídas ante fluctuaciones.',
     deliverables: [
-      'Adecuación ANSI/TIA-942 con gabinetes 42U (MDF) y 12U (IDF)',
-      'Sellado cortafuego UL 1479 y puesta a tierra ANSI/TIA-607 (< 5 Ohmios)',
+      'Adecuación ANSI/TIA-942 con gabinetes 42U y 12U',
+      'Sellado cortafuego UL 1479 y puesta a tierra ANSI/TIA-607',
       'Sistemas de respaldo UPS Online e Interactivos con tomas reguladas',
     ],
     defaultModality: 'llave-en-mano',

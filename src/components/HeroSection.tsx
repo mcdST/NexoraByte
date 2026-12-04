@@ -138,10 +138,7 @@ export function HeroSection() {
           <div className="mt-14 rounded-xl border border-slate-200 bg-[#0F172A] p-6 text-white sm:p-8">
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
               <div>
-                <p className="text-xs font-semibold text-[#06B6D4]">
-                  Cumplimiento normativo internacional
-                </p>
-                <h3 className="mt-1.5 text-xl font-bold tracking-tight text-white">
+                <h3 className="text-xl font-bold tracking-tight text-white">
                   Estándares ANSI/TIA e ISO/IEC que rigen cada instalación
                 </h3>
               </div>
@@ -164,7 +161,7 @@ export function HeroSection() {
                     role="tab"
                     aria-selected={isSelected}
                     onClick={() => setSelectedStandardCode(std.code)}
-                    className={`min-h-10 rounded-lg px-3.5 py-2 font-[family-name:var(--font-mono)] text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 ${
+                    className={`min-h-10 rounded-lg px-3.5 py-2 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 ${
                       isSelected
                         ? 'bg-[#06B6D4] text-[#0F172A]'
                         : 'border border-slate-700 bg-slate-800/70 text-slate-200 hover:border-[#06B6D4]/70 hover:text-white'
@@ -183,7 +180,7 @@ export function HeroSection() {
               <div className="space-y-1.5">
                 <div className="flex flex-wrap items-center gap-2 text-xs text-[#06B6D4]">
                   <Shield className="h-4 w-4 shrink-0" aria-hidden="true" />
-                  <span className="font-[family-name:var(--font-mono)] font-semibold">
+                  <span className="font-semibold">
                     {activeStandard.code}
                   </span>
                   <span aria-hidden="true">·</span>

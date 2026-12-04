@@ -78,7 +78,7 @@ export function ContactSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
           <p className="text-sm font-semibold text-[#0E7490]">
-            Contacto Directo en Panamá
+            Contacto Directo
           </p>
           <h2
             id="contacto-heading"
@@ -425,18 +425,13 @@ export function ContactSection() {
 
         {/* Tabla Compacta de Tiempos de Respuesta SLA (Severidad 1 a 4) */}
         <div className="mt-14 border-t border-slate-200 pt-12">
-          <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
-            <div>
-              <p className="text-xs font-semibold text-[#0E7490]">
-                Compromiso de Continuidad Operativa
-              </p>
-              <h3 className="mt-1 text-xl font-bold tracking-tight text-[#0F172A]">
-                Tiempos de respuesta y resolución SLA (Severidad 1 a 4)
-              </h3>
-            </div>
-            <p className="font-[family-name:var(--font-mono)] text-xs text-slate-500">
-              Disponibilidad objetivo: 99.9%
+          <div>
+            <p className="text-xs font-semibold text-[#0E7490]">
+              Compromiso de Continuidad Operativa
             </p>
+            <h3 className="mt-1 text-xl font-bold tracking-tight text-[#0F172A]">
+              Tiempos de respuesta y resolución SLA (Severidad 1 a 4)
+            </h3>
           </div>
 
           <div className="mt-5 overflow-x-auto rounded-xl border border-slate-200 bg-white">
@@ -454,7 +449,7 @@ export function ContactSection() {
                 {SLA_TABLE.map((row) => (
                   <tr key={row.severity} className="hover:bg-slate-50/70">
                     <td className="px-4 py-3 whitespace-nowrap">
-                      <span className="font-[family-name:var(--font-mono)] text-xs font-bold text-[#0F172A]">
+                      <span className="text-xs font-bold text-[#0F172A]">
                         {row.severity}
                       </span>{' '}
                       <span className="text-xs font-semibold text-[#0E7490]">
@@ -462,10 +457,10 @@ export function ContactSection() {
                       </span>
                     </td>
                     <td className="px-4 py-3 text-xs sm:text-sm">{row.description}</td>
-                    <td className="px-4 py-3 font-[family-name:var(--font-mono)] text-xs font-bold text-[#1B365D] tabular-nums whitespace-nowrap">
+                    <td className="px-4 py-3 text-xs font-bold text-[#1B365D] tabular-nums whitespace-nowrap sm:text-sm">
                       {row.responseTime}
                     </td>
-                    <td className="px-4 py-3 font-[family-name:var(--font-mono)] text-xs font-semibold text-[#0F172A] tabular-nums whitespace-nowrap">
+                    <td className="px-4 py-3 text-xs font-semibold text-[#0F172A] tabular-nums whitespace-nowrap sm:text-sm">
                       {row.resolutionTime}
                     </td>
                     <td className="px-4 py-3 text-xs text-slate-600 whitespace-nowrap">

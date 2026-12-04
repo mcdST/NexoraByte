@@ -81,10 +81,7 @@ export function PortfolioSection({ onQuoteSimilarProject }: PortfolioSectionProp
           <div className="border-b border-slate-200 bg-[#0F172A] px-6 py-7 text-white sm:px-8">
             <div className="flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
               <div>
-                <p className="text-xs font-semibold text-[#06B6D4]">
-                  Caso de Estudio Estrella · Cliente: {BRISAS_CASE_STUDY.client}
-                </p>
-                <h3 className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+                <h3 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
                   {BRISAS_CASE_STUDY.title}
                 </h3>
                 <p className="mt-2 inline-flex items-center gap-1.5 text-sm text-slate-300">
@@ -574,7 +571,7 @@ export function PortfolioSection({ onQuoteSimilarProject }: PortfolioSectionProp
                       <span aria-hidden="true">·</span>
                       <span>{project.location}</span>
                       <span aria-hidden="true">·</span>
-                      <span className="font-[family-name:var(--font-mono)] tabular-nums">
+                      <span className="tabular-nums">
                         {project.year}
                       </span>
                     </div>
@@ -594,7 +591,7 @@ export function PortfolioSection({ onQuoteSimilarProject }: PortfolioSectionProp
                   </div>
 
                   <div className="mt-6 border-t border-slate-200 pt-4">
-                    <p className="font-[family-name:var(--font-mono)] text-sm font-bold text-[#1B365D] tabular-nums">
+                    <p className="text-sm font-bold text-[#1B365D] tabular-nums">
                       {project.headlineMetric}
                     </p>
                     <p className="mt-0.5 text-xs text-slate-500">
